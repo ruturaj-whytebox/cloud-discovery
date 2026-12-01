@@ -1,0 +1,336 @@
+{
+  "collectedAt": "2026-11-19T11:28:39.244Z",
+  "account": {
+    "accountId": "612476431149",
+    "identityArn": "arn:aws:iam::612476431149:user/cybrx-ruturaj1",
+    "baseIdentityArn": "arn:aws:iam::612476431149:user/cybrx-ruturaj1",
+    "assumedRoleArn": null
+  },
+  "regions": [
+    "ap-southeast-2",
+    "ap-south-1"
+  ],
+  "instances": [],
+  "rawByRegion": {
+    "ap-southeast-2": {
+      "reservations": [],
+      "volumes": [],
+      "networkInterfaces": [],
+      "securityGroups": [
+        {
+          "GroupId": "sg-0457a0409e214dc4a",
+          "IpPermissionsEgress": [
+            {
+              "IpProtocol": "-1",
+              "UserIdGroupPairs": [],
+              "IpRanges": [
+                {
+                  "CidrIp": "0.0.0.0/0"
+                }
+              ],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ],
+          "VpcId": "vpc-0d000c2fa027bdfd5",
+          "SecurityGroupArn": "arn:aws:ec2:ap-southeast-2:612476431149:security-group/sg-0457a0409e214dc4a",
+          "OwnerId": "612476431149",
+          "GroupName": "default",
+          "Description": "default VPC security group",
+          "IpPermissions": [
+            {
+              "IpProtocol": "-1",
+              "UserIdGroupPairs": [
+                {
+                  "UserId": "612476431149",
+                  "GroupId": "sg-0457a0409e214dc4a"
+                }
+              ],
+              "IpRanges": [],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ]
+        }
+      ],
+      "subnets": [
+        {
+          "AvailabilityZoneId": "apse2-az1",
+          "MapCustomerOwnedIpOnLaunch": false,
+          "OwnerId": "612476431149",
+          "AssignIpv6AddressOnCreation": false,
+          "Ipv6CidrBlockAssociationSet": [],
+          "SubnetArn": "arn:aws:ec2:ap-southeast-2:612476431149:subnet/subnet-05edc0d9128d6d3ff",
+          "EnableDns64": false,
+          "Ipv6Native": false,
+          "PrivateDnsNameOptionsOnLaunch": {
+            "HostnameType": "ip-name",
+            "EnableResourceNameDnsARecord": false,
+            "EnableResourceNameDnsAAAARecord": false
+          },
+          "BlockPublicAccessStates": {
+            "InternetGatewayBlockMode": "off"
+          },
+          "SubnetId": "subnet-05edc0d9128d6d3ff",
+          "State": "available",
+          "VpcId": "vpc-0d000c2fa027bdfd5",
+          "CidrBlock": "172.31.0.0/20",
+          "AvailableIpAddressCount": 4091,
+          "AvailabilityZone": "ap-southeast-2a",
+          "DefaultForAz": true,
+          "MapPublicIpOnLaunch": true
+        },
+        {
+          "AvailabilityZoneId": "apse2-az2",
+          "MapCustomerOwnedIpOnLaunch": false,
+          "OwnerId": "612476431149",
+          "AssignIpv6AddressOnCreation": false,
+          "Ipv6CidrBlockAssociationSet": [],
+          "SubnetArn": "arn:aws:ec2:ap-southeast-2:612476431149:subnet/subnet-081569263978a0858",
+          "EnableDns64": false,
+          "Ipv6Native": false,
+          "PrivateDnsNameOptionsOnLaunch": {
+            "HostnameType": "ip-name",
+            "EnableResourceNameDnsARecord": false,
+            "EnableResourceNameDnsAAAARecord": false
+          },
+          "BlockPublicAccessStates": {
+            "InternetGatewayBlockMode": "off"
+          },
+          "SubnetId": "subnet-081569263978a0858",
+          "State": "available",
+          "VpcId": "vpc-0d000c2fa027bdfd5",
+          "CidrBlock": "172.31.16.0/20",
+          "AvailableIpAddressCount": 4091,
+          "AvailabilityZone": "ap-southeast-2c",
+          "DefaultForAz": true,
+          "MapPublicIpOnLaunch": true
+        },
+        {
+          "AvailabilityZoneId": "apse2-az3",
+          "MapCustomerOwnedIpOnLaunch": false,
+          "OwnerId": "612476431149",
+          "AssignIpv6AddressOnCreation": false,
+          "Ipv6CidrBlockAssociationSet": [],
+          "SubnetArn": "arn:aws:ec2:ap-southeast-2:612476431149:subnet/subnet-0c8ccab6900fa0389",
+          "EnableDns64": false,
+          "Ipv6Native": false,
+          "PrivateDnsNameOptionsOnLaunch": {
+            "HostnameType": "ip-name",
+            "EnableResourceNameDnsARecord": false,
+            "EnableResourceNameDnsAAAARecord": false
+          },
+          "BlockPublicAccessStates": {
+            "InternetGatewayBlockMode": "off"
+          },
+          "SubnetId": "subnet-0c8ccab6900fa0389",
+          "State": "available",
+          "VpcId": "vpc-0d000c2fa027bdfd5",
+          "CidrBlock": "172.31.32.0/20",
+          "AvailableIpAddressCount": 4091,
+          "AvailabilityZone": "ap-southeast-2b",
+          "DefaultForAz": true,
+          "MapPublicIpOnLaunch": true
+        }
+      ],
+      "vpcs": [
+        {
+          "OwnerId": "612476431149",
+          "InstanceTenancy": "default",
+          "CidrBlockAssociationSet": [
+            {
+              "AssociationId": "vpc-cidr-assoc-0b9b9055efbb9952c",
+              "CidrBlock": "172.31.0.0/16",
+              "CidrBlockState": {
+                "State": "associated"
+              }
+            }
+          ],
+          "IsDefault": true,
+          "BlockPublicAccessStates": {
+            "InternetGatewayBlockMode": "off"
+          },
+          "VpcId": "vpc-0d000c2fa027bdfd5",
+          "State": "available",
+          "CidrBlock": "172.31.0.0/16",
+          "DhcpOptionsId": "dopt-0b32ae348f9a61989"
+        }
+      ],
+      "elasticIps": [],
+      "instanceStatuses": [],
+      "instanceTypes": [],
+      "images": [],
+      "systemsManager": {
+        "information": [],
+        "inventory": {}
+      }
+    },
+    "ap-south-1": {
+      "reservations": [],
+      "volumes": [],
+      "networkInterfaces": [],
+      "securityGroups": [
+        {
+          "GroupId": "sg-010060ab632fd9d3b",
+          "IpPermissionsEgress": [
+            {
+              "IpProtocol": "-1",
+              "UserIdGroupPairs": [],
+              "IpRanges": [
+                {
+                  "CidrIp": "0.0.0.0/0"
+                }
+              ],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ],
+          "VpcId": "vpc-04f76440219120759",
+          "SecurityGroupArn": "arn:aws:ec2:ap-south-1:612476431149:security-group/sg-010060ab632fd9d3b",
+          "OwnerId": "612476431149",
+          "GroupName": "default",
+          "Description": "default VPC security group",
+          "IpPermissions": [
+            {
+              "IpProtocol": "-1",
+              "UserIdGroupPairs": [
+                {
+                  "UserId": "612476431149",
+                  "GroupId": "sg-010060ab632fd9d3b"
+                }
+              ],
+              "IpRanges": [],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ]
+        }
+      ],
+      "subnets": [
+        {
+          "AvailabilityZoneId": "aps1-az2",
+          "MapCustomerOwnedIpOnLaunch": false,
+          "OwnerId": "612476431149",
+          "AssignIpv6AddressOnCreation": false,
+          "Ipv6CidrBlockAssociationSet": [],
+          "SubnetArn": "arn:aws:ec2:ap-south-1:612476431149:subnet/subnet-0ffd63dec6b813539",
+          "EnableDns64": false,
+          "Ipv6Native": false,
+          "PrivateDnsNameOptionsOnLaunch": {
+            "HostnameType": "ip-name",
+            "EnableResourceNameDnsARecord": false,
+            "EnableResourceNameDnsAAAARecord": false
+          },
+          "BlockPublicAccessStates": {
+            "InternetGatewayBlockMode": "off"
+          },
+          "SubnetId": "subnet-0ffd63dec6b813539",
+          "State": "available",
+          "VpcId": "vpc-04f76440219120759",
+          "CidrBlock": "172.31.16.0/20",
+          "AvailableIpAddressCount": 4091,
+          "AvailabilityZone": "ap-south-1c",
+          "DefaultForAz": true,
+          "MapPublicIpOnLaunch": true
+        },
+        {
+          "AvailabilityZoneId": "aps1-az1",
+          "MapCustomerOwnedIpOnLaunch": false,
+          "OwnerId": "612476431149",
+          "AssignIpv6AddressOnCreation": false,
+          "Ipv6CidrBlockAssociationSet": [],
+          "SubnetArn": "arn:aws:ec2:ap-south-1:612476431149:subnet/subnet-012ea65964271be90",
+          "EnableDns64": false,
+          "Ipv6Native": false,
+          "PrivateDnsNameOptionsOnLaunch": {
+            "HostnameType": "ip-name",
+            "EnableResourceNameDnsARecord": false,
+            "EnableResourceNameDnsAAAARecord": false
+          },
+          "BlockPublicAccessStates": {
+            "InternetGatewayBlockMode": "off"
+          },
+          "SubnetId": "subnet-012ea65964271be90",
+          "State": "available",
+          "VpcId": "vpc-04f76440219120759",
+          "CidrBlock": "172.31.32.0/20",
+          "AvailableIpAddressCount": 4091,
+          "AvailabilityZone": "ap-south-1a",
+          "DefaultForAz": true,
+          "MapPublicIpOnLaunch": true
+        },
+        {
+          "AvailabilityZoneId": "aps1-az3",
+          "MapCustomerOwnedIpOnLaunch": false,
+          "OwnerId": "612476431149",
+          "AssignIpv6AddressOnCreation": false,
+          "Ipv6CidrBlockAssociationSet": [],
+          "SubnetArn": "arn:aws:ec2:ap-south-1:612476431149:subnet/subnet-05b351203ae2c1282",
+          "EnableDns64": false,
+          "Ipv6Native": false,
+          "PrivateDnsNameOptionsOnLaunch": {
+            "HostnameType": "ip-name",
+            "EnableResourceNameDnsARecord": false,
+            "EnableResourceNameDnsAAAARecord": false
+          },
+          "BlockPublicAccessStates": {
+            "InternetGatewayBlockMode": "off"
+          },
+          "SubnetId": "subnet-05b351203ae2c1282",
+          "State": "available",
+          "VpcId": "vpc-04f76440219120759",
+          "CidrBlock": "172.31.0.0/20",
+          "AvailableIpAddressCount": 4091,
+          "AvailabilityZone": "ap-south-1b",
+          "DefaultForAz": true,
+          "MapPublicIpOnLaunch": true
+        }
+      ],
+      "vpcs": [
+        {
+          "OwnerId": "612476431149",
+          "InstanceTenancy": "default",
+          "CidrBlockAssociationSet": [
+            {
+              "AssociationId": "vpc-cidr-assoc-09f0b537408a042a4",
+              "CidrBlock": "172.31.0.0/16",
+              "CidrBlockState": {
+                "State": "associated"
+              }
+            }
+          ],
+          "IsDefault": true,
+          "BlockPublicAccessStates": {
+            "InternetGatewayBlockMode": "off"
+          },
+          "VpcId": "vpc-04f76440219120759",
+          "State": "available",
+          "CidrBlock": "172.31.0.0/16",
+          "DhcpOptionsId": "dopt-0499c8c3e49fbfa0a"
+        }
+      ],
+      "elasticIps": [],
+      "instanceStatuses": [],
+      "instanceTypes": [],
+      "images": [],
+      "systemsManager": {
+        "information": [],
+        "inventory": {}
+      }
+    }
+  },
+  "s3Buckets": [
+    {
+      "Name": "cybrx-asset-s3-v1-612476431149-us-east-1-an",
+      "CreationDate": "2026-11-19T11:11:38.000Z",
+      "BucketArn": "arn:aws:s3:::cybrx-asset-s3-v1-612476431149-us-east-1-an"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "instances": 0,
+    "buckets": 1,
+    "regionsScanned": 2,
+    "errors": 0
+  }
+}
